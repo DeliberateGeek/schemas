@@ -55,7 +55,7 @@
           "kind": {
             "type": "string",
             "pattern": "^[a-z0-9_]+$",
-            "description": "Detail Home Assistant tiers on. config_drift: the role name. patch_lag: security_failed, security_pending, pending or pin_overdue. restart_pending: service, kernel or microcode."
+            "description": "Detail Home Assistant tiers on. config_drift: the role name. patch_lag: security_failed, security_stale, security_pending, pending or pin_overdue. restart_pending: service, kernel or microcode."
           },
           "since": {
             "type": "string",
