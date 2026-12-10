@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://schemas.deliberategeek.com/fleet-report/v1/fleet-report.schema.json",
   "title": "Fleet Report",
-  "description": "One check's report on one machine, published over MQTT by the HomelabIaC fleet report publisher and read by Home Assistant. Topics, discovery and retention: HomelabIaC configuration/docs/fleet-report-contract.md. Provisional until DeliberateGeek/Homelab#431 closes; until then a breaking change edits v1 in place.",
+  "description": "One check's report on one machine, published over MQTT by the HomelabIaC fleet report publisher and read by Home Assistant. Topics, discovery and retention: HomelabIaC configuration/docs/fleet-report-contract.md.",
   "type": "object",
   "additionalProperties": false,
   "required": ["$schema", "machine", "check", "status", "reported_at", "max_age", "findings"],
