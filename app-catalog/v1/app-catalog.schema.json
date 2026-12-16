@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://schemas.deliberategeek.com/app-catalog/v1/app-catalog.schema.json",
   "title": "Windows Bootstrap App Catalog",
-  "description": "Contract for the WindowsBootstrap INSTALL catalog: the governed superset of applications to install on a Windows machine (Universal + Optional), with tags and per-entry metadata. Consumed by Test-Catalog (in-box Test-Json -Schema) at authoring time and by the compiler that emits a winget configure (.winget) file. See WindowsBootstrap docs/design/app-catalog.md.",
+  "description": "Contract for the WindowsBootstrap INSTALL catalog: the governed superset of applications to install on a Windows machine (Universal + Optional), with tags and per-entry metadata. Consumed by Test-Catalog (with the JsonSchema.Net library that ships with PowerShell) at authoring time and by the compiler that emits a winget configure (.winget) file. See WindowsBootstrap docs/design/app-catalog.md.",
   "type": "object",
   "additionalProperties": false,
   "required": ["entries"],

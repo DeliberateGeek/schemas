@@ -18,7 +18,6 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "description": "One package. Avoid if/then, not, anyOf and oneOf in this object: PowerShell's Test-Json reports the failed checks inside them as errors, flagging every valid entry. Use dependencies instead.",
         "required": ["name", "why"],
         "properties": {
           "name": {
