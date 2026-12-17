@@ -17,7 +17,7 @@
       "description": "The machine's inventory hostname, or \"fleet\" for a check that covers the whole fleet. Limited to the characters Home Assistant allows in a discovery topic ID."
     },
     "check": {
-      "enum": ["config", "vm_shape", "inventory", "local_status", "attended_config", "planned_update"],
+      "enum": ["config", "vm_shape", "inventory", "local_status", "attended_config", "planned_update", "snapshot_cleanup", "test_vm_age"],
       "description": "Which check produced the report."
     },
     "status": {
@@ -49,8 +49,8 @@
         "required": ["category", "line"],
         "properties": {
           "category": {
-            "enum": ["config_drift", "unapplied_code", "inventory_drift", "vm_shape_drift", "restart_pending", "patch_lag", "hand_installed"],
-            "description": "The finding, as Drift & Patching - Design section 2 names them."
+            "enum": ["config_drift", "unapplied_code", "inventory_drift", "vm_shape_drift", "restart_pending", "patch_lag", "hand_installed", "stale_test_vm"],
+            "description": "The finding, as Drift & Patching - Design section 2 names them; stale_test_vm is named by Change Testing - Design section 5."
           },
           "kind": {
             "type": "string",
