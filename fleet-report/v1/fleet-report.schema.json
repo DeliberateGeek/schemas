@@ -17,7 +17,7 @@
       "description": "The machine's inventory hostname, or \"fleet\" for a check that covers the whole fleet. Limited to the characters Home Assistant allows in a discovery topic ID."
     },
     "check": {
-      "enum": ["config", "vm_shape", "inventory", "local_status", "attended_config", "planned_update", "snapshot_cleanup", "test_vm_age"],
+      "enum": ["config", "vm_shape", "inventory", "local_status", "attended_config", "planned_update", "snapshot_cleanup", "test_vm_age", "wildcard_cert"],
       "description": "Which check produced the report."
     },
     "status": {
@@ -49,13 +49,13 @@
         "required": ["category", "line"],
         "properties": {
           "category": {
-            "enum": ["config_drift", "unapplied_code", "inventory_drift", "vm_shape_drift", "restart_pending", "patch_lag", "hand_installed", "stale_test_vm"],
-            "description": "The finding, as Drift & Patching - Design section 2 names them; stale_test_vm is named by Change Testing - Design section 5."
+            "enum": ["config_drift", "unapplied_code", "inventory_drift", "vm_shape_drift", "restart_pending", "patch_lag", "hand_installed", "stale_test_vm", "cert_drift"],
+            "description": "The finding, as Drift & Patching - Design section 2 names them; stale_test_vm is named by Change Testing - Design section 5; cert_drift is named by the Sectigo Wildcard Cert Renewal Procedure (a Homelab vault note)."
           },
           "kind": {
             "type": "string",
             "pattern": "^[a-z0-9_]+$",
-            "description": "Detail Home Assistant tiers on. config_drift: the role name. unapplied_code: not_deployed or not_applied. patch_lag: security_failed, security_stale, security_pending, pending or pin_overdue. restart_pending: service, kernel or microcode."
+            "description": "Detail Home Assistant tiers on. config_drift: the role name. unapplied_code: not_deployed or not_applied. patch_lag: security_failed, security_stale, security_pending, pending or pin_overdue. restart_pending: service, kernel or microcode. cert_drift: fingerprint or chain."
           },
           "since": {
             "type": "string",
