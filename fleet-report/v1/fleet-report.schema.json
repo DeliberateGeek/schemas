@@ -50,7 +50,7 @@
         "properties": {
           "category": {
             "enum": ["config_drift", "unapplied_code", "inventory_drift", "vm_shape_drift", "restart_pending", "patch_lag", "hand_installed", "stale_test_vm", "cert_drift"],
-            "description": "The finding, as Drift & Patching - Design section 2 names them; stale_test_vm is named by Change Testing - Design section 5; cert_drift is named by the Sectigo Wildcard Cert Renewal Procedure (a Homelab vault note)."
+            "description": "The finding, as Drift & Patching - Design section 2 names them; stale_test_vm is named by Change Testing - Design section 5; cert_drift is named by the Wildcard Certificate Renewal Runbook (a Homelab vault note)."
           },
           "kind": {
             "type": "string",
